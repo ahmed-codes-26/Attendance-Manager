@@ -1,0 +1,8 @@
+Ismail,P
+Abeer,P
+Khizer,A
+Awais,P
+Zaid,P
+Bilal,P
+Azaan,P
+Yousaf,A
